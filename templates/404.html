@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block obsah %}
+{{ m::banner(nadpis="Stránka nenalezena", podnadpis="Tato adresa na webu neexistuje nebo se přesunula.") }}
+<div class="obal text">
+  <p>Zkuste se vrátit na <a href="{{ get_url(path='@/_index.md') }}">úvodní stránku</a> nebo použít nabídku nahoře.</p>
+</div>
+{% endblock %}
