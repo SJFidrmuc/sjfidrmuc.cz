@@ -7,27 +7,34 @@ description = "Moje diplomová a bakalářská práce, seminární práce, proje
 
 **Virtuální výzkumné prostředí pro 3D objekty kulturního dědictví**
 
-- [Moje magisterská diplomová práce – odkaz na Google Disk](https://drive.google.com/drive/folders/1hzTVi_Q3c_DBOZi6r2htefoAHRNHQSL-?usp=sharing)
+- {{ dokument(cesta="diplomova-prace/diplomova-prace.pdf", text="Diplomová práce – plný text", velikost="PDF · 33 MB") }}
+- {{ dokument(cesta="diplomova-prace/posudek-vedouciho.pdf", text="Posudek vedoucího práce", velikost="PDF · 1,5 MB") }}
+- {{ dokument(cesta="diplomova-prace/posudek-oponenta.pdf", text="Posudek oponenta", velikost="PDF · 1,7 MB") }}
+- {{ dokument(cesta="diplomova-prace/prubeh-obhajoby.pdf", text="Průběh obhajoby", velikost="PDF · 42 kB") }}
 
 Magisterská diplomová práce je také dostupná na [webu Masarykovy univerzity](https://is.muni.cz/th/a6nkz/) nebo prostřednictvím systému [Theses.cz](https://theses.cz/id/kx0ich/).
 
 ## Moje absolventská práce bakalářského studia
 
-- [Moje bakalářská práce – odkaz na Google Disk](https://drive.google.com/drive/folders/1hXjhDgkuwNu6v4y3FyAs3xf-MJoJ7DQN?usp=sharing)
+- {{ dokument(cesta="bakalarska-prace/bakalarska-prace.pdf", text="Bakalářská práce – Tvorba učebního textu pro výuku programování CNC", velikost="PDF · 0,9 MB") }}
+- {{ dokument(cesta="bakalarska-prace/priloha-prezentace.pdf", text="Příloha – prezentace", velikost="PDF · 1,4 MB") }}
+- {{ dokument(cesta="bakalarska-prace/posudek-vedouciho.pdf", text="Posudek vedoucího práce", velikost="PDF · 26 kB") }}
+- {{ dokument(cesta="bakalarska-prace/posudek-oponenta.pdf", text="Posudek oponenta", velikost="PDF · 25 kB") }}
+- {{ dokument(cesta="bakalarska-prace/protokol-o-shode.pdf", text="Protokol o shodě (Theses.cz)", velikost="PDF · 0,3 MB") }}
 
 Bakalářská práce je také dostupná na webu Mendelovy univerzity nebo v systému [Theses.cz](https://theses.cz/id/6f29lv/).
 
 ## Některé z mých seminárních prací z bakalářského studia
 
-- [Práce ze základů sociologie](https://drive.google.com/file/d/1_bUkJXxFJa-sWAe66SRMMZbbf-JU9ExT/view?usp=sharing), která mi rovnou hodila A ze zkoušky
-- [Seminárka do speciální pedagogiky](https://drive.google.com/file/d/1MdEH3pFjOlkcs-P3Am4Ek6cUS6MvdxCa/view?usp=drive_link) zaměřená na surdopedii
-- [Seminární práce – Pedagogika volného času](https://drive.google.com/file/d/1o_1FLoqGcdkOkBKE49N09eW97dg5nWKE/view?usp=sharing)
-- [Prezentace pro Didaktiku OV – CNC frézování](https://docs.google.com/presentation/d/1KduJGlMwB52EM9obeXl374dfC1yWr3DZ/edit?usp=sharing)
+- {{ dokument(cesta="seminarky/sociologie.pdf", text="Práce ze základů sociologie", velikost="PDF · 0,4 MB") }}, která mi rovnou hodila A ze zkoušky
+- {{ dokument(cesta="seminarky/surdopedie.pdf", text="Seminárka do speciální pedagogiky", velikost="PDF · 0,3 MB") }} zaměřená na surdopedii
+- {{ dokument(cesta="seminarky/pedagogika-volneho-casu.pdf", text="Seminární práce – Pedagogika volného času", velikost="PDF · 0,3 MB") }}
+- {{ dokument(cesta="seminarky/cnc-frezovani-prezentace.pptx", text="Prezentace pro Didaktiku OV – CNC frézování", velikost="PowerPoint · 0,4 MB") }}
 
 ## Moje práce z KISKu
 
-- [Komiks „Šikana do školy nepatří“](https://drive.google.com/file/d/1UlsoNA_gmHnUg0UkgQqwIngpYSYbjKx8/view?usp=sharing) z předmětu ISKM58 Online vzdělávání: od designu k praxi
-- [Seminární práce „Exkurze do knihoven“](https://drive.google.com/file/d/13H9vQav376xb73kyeUeclG0xMtQ93AfC/view?usp=sharing)
+- {{ dokument(cesta="kisk/sikana-do-skoly-nepatri.pdf", text="Komiks „Šikana do školy nepatří“", velikost="PDF · 2,8 MB") }} z předmětu ISKM58 Online vzdělávání: od designu k praxi
+- {{ dokument(cesta="kisk/exkurze-do-knihoven.pdf", text="Seminární práce „Exkurze do knihoven“", velikost="PDF · 0,2 MB") }}
 - [Seminární práce na téma IoT](https://drive.google.com/file/d/18I0O5CCXgHRXkeDKJ75z-kTZc4Xh_GOH/view?usp=drive_link) do předmětu ISKB30 Informace, komunikace a identita
 - [Projekt OAIS archivu pro 3D skeny soch](https://drive.google.com/file/d/1eWZrjVsY1FkfL9IrljRXZ3GV-VGs9Izk/view?usp=drive_link) do předmětu ISKB49 Digitální kurátorství
 - [Práce](https://drive.google.com/file/d/1IYhoFXKmfQX5od8-TxZnWPGc8G5gZooq/view?usp=drive_link) do předmětu ISKB48 Digitalizace kulturního dědictví

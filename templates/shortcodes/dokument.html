@@ -1,0 +1,2 @@
+{#- Odkaz na dokument uložený v static/dokumenty. Parametry: cesta, text, popis (volitelný), velikost (např. "PDF · 0,4 MB") -#}
+<a href="{{ get_url(path='dokumenty/' ~ cesta) }}">{{ text }}</a>{% if velikost %} <span class="dok-meta">({{ velikost }})</span>{% endif %}

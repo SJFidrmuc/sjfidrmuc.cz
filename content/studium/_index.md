@@ -68,7 +68,7 @@ Poslední tři jmenované předměty se hodně prolínaly do tématu mojí diplo
 - [ISKM07 Literatura, kultura a humanitní vědy](@/studium/reflexe-jaro-2025.md#iskm07)
 - [ISKM09 LIS Workshop](@/studium/reflexe-jaro-2025.md#iskm09)
 - [ISKB49 Digitální kurátorství](@/studium/reflexe-jaro-2025.md#iskb49)
-- ISKM06 Učící se společnost
+- [ISKM06 Učící se společnost](@/studium/reflexe-jaro-2025.md#iskm06)
 - [ISKM08 Diplomový seminář II.](@/studium/reflexe-jaro-2025.md#iskm08)
 - [KPI22 Kreativní práce s informacemi](@/studium/reflexe-jaro-2025.md#kpi22)
 - [KPI33 Kurz rozvoje digitálních kompetencí](@/studium/reflexe-jaro-2025.md#kpi33)

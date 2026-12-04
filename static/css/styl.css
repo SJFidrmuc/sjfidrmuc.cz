@@ -232,3 +232,10 @@ main { flex: 1; }
   .hrdina, .banner { background: none; color: #000; }
   .banner h1, .banner p, .banner-zpet { color: #000; }
 }
+
+/* Odkazy na stažitelné dokumenty */
+.dok-meta {
+  color: var(--tlumeny);
+  font-size: .85em;
+  white-space: nowrap;
+}

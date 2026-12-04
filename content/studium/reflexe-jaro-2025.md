@@ -48,6 +48,14 @@ Tento předmět výrazně ovlivnil moje další směřování studia v oblasti m
 
 Digitální kurátoři, kteří budou mít tyto archivy v gesci, budou osoby s velkou odpovědností a velkými nároky na jejich erudici, je proto dobré, že je možnost se v této oblasti vzdělávat. Chápu, že tento předmět je jen pootevřením dveří do tohoto světa, ale člověka, který má o tuto oblast zájem, nasměruje správným směrem a ukáže mu, kde si má hledat další informace.
 
+## ISKM06 Učící se společnost {#iskm06}
+
+Absolvování předmětu Učící se společnost pod vedením docenta Černého pro mě představovalo zásadní teoretický i filozofický vhled do proměn vzdělávání a práce s informacemi v kontextu současné digitální kultury. Kurz propojil pedagogické, sociologické i technologické perspektivy a ukázal, že učení v síťové společnosti dávno překračuje hranice formálních institucí a stává se celoživotním, kontinuálním procesem. Velkým přínosem byla možnost nahlédnout na vzdělávání prostřednictvím moderních koncepcí, jako je konektivismus, konstruktivismus či role otevřených vzdělávacích zdrojů, které zásadním způsobem redefinují vztah mezi vyučujícím, studujícím a samotným obsahem.
+
+Těžištěm mého studijního přínosu byla kritická reflexe studijní literatury a vypracování závěrečných výstupů, v nichž jsem propojoval teoretické koncepty informační a učící se společnosti s reálnou edukační praxí. Předmět mi umožnil hlouběji porozumět tomu, jak digitální technologie, algoritmické systémy a proměňující se informační prostředí ovlivňují kognitivní procesy, motivaci k učení i samotnou organizaci kurikula. Získal jsem jasnější analytický rámec pro uvažování o tom, jak v digitální éře navrhovat smysluplné vzdělávací ekosystémy, které u studujících rozvíjejí autonomii, kritické myšlení a schopnost adaptace na rychlé společenské i technologické změny.
+
+Celkově kurz vnímám jako významný koncepční pilíř studia, který mi pomohl zasadit každodenní pedagogickou i informační činnost do širšího společenského a filozofického kontextu. Osvojení si principů učící se společnosti pro mě znamená nejen obohacení teoretického aparátu v oblasti informační vědy a vzdělávacích technologií, ale také cennou inspiraci pro vlastní pedagogickou praxi a tvorbu moderních výukových materiálů.
+
 ## KPI22 Kreativní práce s informacemi {#kpi22}
 
 Absolvování e-learningového kurzu KPI22 Kreativní práce s informacemi pod vedením docenta Černého a jeho týmu pro mě představovalo mimořádně praktický a seberozvojový modul, který v mnoha ohledech proměnil můj každodenní přístup ke studiu i akademické práci. Kurz vynikal neobyčejně širokým záběrem metodických nástrojů – od nácviku asociativního myšlení, myšlenkových map a tvůrčího psaní až po techniky efektivního a kritického čtení, pokročilého zápisu poznámek či vizualizace dat skrze infografiku a náčrtky. Klíčovým přínosem bylo propojení tradičních konceptů seberegulace s aktuálními možnostmi generativní umělé inteligence v kreativním procesu.
