@@ -17,6 +17,7 @@ Magisterská diplomová práce je také dostupná na [webu Masarykovy univerzity
 ## Moje absolventská práce bakalářského studia
 
 - {{ dokument(cesta="bakalarska-prace/bakalarska-prace.pdf", text="Bakalářská práce – Tvorba učebního textu pro výuku programování CNC", velikost="PDF · 0,9 MB") }}
+- {{ dokument(cesta="bakalarska-prace/priloha-ucebni-text.pdf", text="Příloha 1 – učební text", velikost="PDF · 1,8 MB") }}
 - {{ dokument(cesta="bakalarska-prace/priloha-prezentace.pdf", text="Příloha – prezentace", velikost="PDF · 1,4 MB") }}
 - {{ dokument(cesta="bakalarska-prace/posudek-vedouciho.pdf", text="Posudek vedoucího práce", velikost="PDF · 26 kB") }}
 - {{ dokument(cesta="bakalarska-prace/posudek-oponenta.pdf", text="Posudek oponenta", velikost="PDF · 25 kB") }}
