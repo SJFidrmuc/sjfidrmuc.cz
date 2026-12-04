@@ -1,0 +1,10 @@
+{# Záhlaví podstránky (pruh s nadpisem). #}
+{% macro banner(nadpis, podnadpis="", zpet="", zpet_text="") -%}
+<section class="banner">
+  <div class="obal">
+    {%- if zpet %}<a class="banner-zpet" href="{{ zpet | safe }}">← {{ zpet_text }}</a>{% endif %}
+    <h1>{{ nadpis }}</h1>
+    {%- if podnadpis %}<p>{{ podnadpis }}</p>{% endif %}
+  </div>
+</section>
+{%- endmacro banner %}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" fill="none" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <pattern id="tecky" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.2" fill="#ffffff" fill-opacity=".16"/>
+    </pattern>
+    <linearGradient id="zmizeni" x1="0" y1="0" x2="1" y2="0">
+      <stop offset=".3" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".62" stop-color="#fff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="maska"><rect width="1200" height="520" fill="url(#zmizeni)"/></mask>
+  </defs>
+  <g mask="url(#maska)">
+    <rect width="1200" height="520" fill="url(#tecky)"/>
+    <!-- obvodové dráhy -->
+    <g stroke="#7dd3fc" stroke-opacity=".38" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M520 90h140l40 40h120"/>
+      <path d="M560 440h180l36-36h96"/>
+      <path d="M690 60v60l30 30h90"/>
+      <path d="M700 300h90l24 24h70"/>
+      <path d="M1060 90h60v90"/>
+      <path d="M1080 430v-70h60"/>
+    </g>
+    <g fill="#0b1f4a" stroke="#7dd3fc" stroke-opacity=".6" stroke-width="1.6">
+      <circle cx="820" cy="130" r="5"/><circle cx="660" cy="90" r="5"/><circle cx="836" cy="404" r="5"/>
+      <circle cx="810" cy="150" r="5"/><circle cx="884" cy="324" r="5"/><circle cx="1120" cy="180" r="5"/>
+      <circle cx="1140" cy="360" r="5"/>
+    </g>
+    <!-- izometrická krychle (3D) -->
+    <g stroke="#bae6fd" stroke-opacity=".75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M930 170l86 50v100l-86 50-86-50V220z"/>
+      <path d="M930 270l86-50M930 270l-86-50M930 270v100"/>
+    </g>
+    <g stroke="#bae6fd" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="5 7" stroke-linejoin="round">
+      <path d="M958 130l86 50v100l-86 50-86-50V180z"/>
+      <path d="M958 230l86-50M958 230l-86-50M958 230v100"/>
+    </g>
+    <g fill="#bae6fd" fill-opacity=".85">
+      <circle cx="930" cy="170" r="3.5"/><circle cx="1016" cy="220" r="3.5"/><circle cx="1016" cy="320" r="3.5"/>
+      <circle cx="930" cy="370" r="3.5"/><circle cx="844" cy="320" r="3.5"/><circle cx="844" cy="220" r="3.5"/>
+      <circle cx="930" cy="270" r="3.5"/>
+    </g>
+  </g>
+</svg>

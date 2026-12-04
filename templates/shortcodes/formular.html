@@ -1,0 +1,10 @@
+{#- Kontaktní formulář Google Forms vložený přímo do stránky. Až do kliknutí se z Googlu nic nenačítá (žádné cookies ani sledování),
+    skript js/web.js po kliknutí vloží formulář. Bez JavaScriptu zůstane odkaz.
+    Adresa je v config.toml → [extra] formular. Použití: {{ formular(text="Napište mi") }} -#}
+<div class="formular" data-formular="{{ config.extra.formular | safe }}?embedded=true">
+  <p>{{ text | default(value="Formulář se načte z Google Forms až po kliknutí.") }}</p>
+  <p class="tlacitka">
+    <button type="button" class="tlacitko" data-formular-tlacitko hidden>Zobrazit formulář</button>
+    <a class="tlacitko tlacitko-obrys" href="{{ config.extra.formular | safe }}" target="_blank" rel="noopener">Otevřít formulář v novém okně</a>
+  </p>
+</div>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+{%- if page -%}{%- set aktualni = page -%}{%- elif section -%}{%- set aktualni = section -%}{%- endif -%}
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if aktualni and aktualni.title and aktualni.path != "/" %}
+  <title>{{ aktualni.title }} · {{ config.title }}</title>
+  {%- else %}
+  <title>{{ config.title }} – osobní web</title>
+  {%- endif %}
+  <meta name="description" content="{% if aktualni and aktualni.description %}{{ aktualni.description }}{% else %}{{ config.description }}{% endif %}">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0b1f4a">
+  <link rel="icon" type="image/svg+xml" href="{{ get_url(path='favicon.svg') }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ get_url(path='favicon-32.png') }}">
+  <link rel="apple-touch-icon" href="{{ get_url(path='apple-touch-icon.png') }}">
+  <link rel="stylesheet" href="{{ get_url(path='css/styl.css', cachebust=true) }}">
+  <meta property="og:title" content="{% if aktualni and aktualni.title and aktualni.path != '/' %}{{ aktualni.title }}{% else %}{{ config.title }}{% endif %}">
+  <meta property="og:description" content="{% if aktualni and aktualni.description %}{{ aktualni.description }}{% else %}{{ config.description }}{% endif %}">
+  <meta property="og:image" content="{{ get_url(path='obrazky/obrazek-pro-sdileni.png') }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <script src="{{ get_url(path='js/web.js', cachebust=true) }}" defer></script>
+</head>
+<body class="{% block telo_trida %}podstranka{% endblock %}">
+<a class="preskocit" href="#obsah">Přeskočit na obsah</a>
+<header class="zahlavi">
+  <div class="obal zahlavi-obsah">
+    <a class="logo" href="{{ get_url(path='@/_index.md') }}">
+      <span class="logo-znak" aria-hidden="true">SF</span>
+      <span class="logo-text">Stanislav Jan Fidrmuc</span>
+    </a>
+    <input type="checkbox" id="menu-prepinac" class="menu-prepinac" aria-hidden="true">
+    <label for="menu-prepinac" class="menu-tlacitko">Nabídka</label>
+    <nav class="menu" aria-label="Nabídka">
+      {%- for polozka in config.extra.menu %}
+        {%- set odkaz = get_url(path="@/" ~ polozka.stranka) %}
+        {%- set aktivni = aktualni and (aktualni.permalink == odkaz or (polozka.stranka != "_index.md" and aktualni.ancestors is containing(polozka.stranka))) %}
+      <a href="{{ odkaz | safe }}"{% if aktivni %} class="aktivni" aria-current="page"{% endif %}>{{ polozka.nazev }}</a>
+      {%- endfor %}
+    </nav>
+  </div>
+</header>
+
+<main id="obsah">
+{% block obsah %}{% endblock %}
+</main>
+
+<footer class="paticka">
+  <div class="obal paticka-obsah">
+    <p>© {{ config.extra.rok }} {{ config.extra.autor }}</p>
+    <p class="paticka-odkazy">
+      <a href="{{ config.extra.orcid }}">ORCID</a>
+      <a href="{{ config.extra.linkedin }}">LinkedIn</a>
+      <a href="{{ config.extra.medium }}">Medium</a>
+      <a href="{{ get_url(path='@/soukromi.md') }}">Soukromí</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

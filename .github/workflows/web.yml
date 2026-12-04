@@ -1,0 +1,56 @@
+# Sestaví web www.sjfidrmuc.cz a zveřejní ho na GitHub Pages.
+# Při pull requestu se web jen sestaví a zkontrolují se odkazy, nezveřejňuje se.
+name: Web
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  ZOLA_VERSION: "0.21.0"
+
+jobs:
+  sestaveni:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: zola@${{ env.ZOLA_VERSION }}
+
+      - name: Sestavení webu
+        run: |
+          zola build
+          # Odkazy od kořene webu (/css/…), aby web fungoval přes http i https.
+          python3 nastroje/odkazy.py public "$(grep -m1 '^base_url' config.toml | cut -d'"' -f2)"
+
+      - name: Kontrola odkazů uvnitř webu
+        run: zola check --skip-external-links
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: public
+
+  zverejneni:
+    if: github.event_name != 'pull_request'
+    needs: sestaveni
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.nasazeni.outputs.page_url }}
+    steps:
+      - id: nasazeni
+        uses: actions/deploy-pages@v4

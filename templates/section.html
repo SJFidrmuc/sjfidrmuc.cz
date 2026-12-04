@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block obsah %}
+{{ m::banner(nadpis=section.extra.nadpis | default(value=section.title), podnadpis=section.extra.podnadpis | default(value="")) }}
+<div class="obal text">
+{{ section.content | safe }}
+</div>
+{% endblock %}

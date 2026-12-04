@@ -1,0 +1,234 @@
+/* Osobní web Mgr. Stanislava Jana Fidrmuce – styl.
+   Barvy a rozměry jsou na jednom místě v :root. Písmo je systémové (nic se nestahuje z cizích serverů). */
+
+:root {
+  --pozadi: #f7f9fc;
+  --plocha: #ffffff;
+  --text: #17202f;
+  --tlumeny: #566175;
+  --cara: #dde4ee;
+  --akcent: #1d4fd7;
+  --akcent-tmavy: #153ba6;
+  --akcent-svetly: #e8eefc;
+  --hrdina-1: #0b1f4a;
+  --hrdina-2: #14399c;
+  --hrdina-3: #2a6df0;
+  --stin: 0 1px 2px rgba(15, 30, 60, .06), 0 8px 24px rgba(15, 30, 60, .07);
+  --stin-hover: 0 2px 4px rgba(15, 30, 60, .08), 0 14px 32px rgba(15, 30, 60, .12);
+  --polomer: 14px;
+  --sirka: 1080px;
+  --sirka-textu: 760px;
+  --pismo: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --pozadi: #0d1422;
+    --plocha: #141d2f;
+    --text: #e6ebf5;
+    --tlumeny: #9aa6bc;
+    --cara: #26324a;
+    --akcent: #7fa6ff;
+    --akcent-tmavy: #a9c2ff;
+    --akcent-svetly: #1b2a4d;
+    --hrdina-1: #070f24;
+    --hrdina-2: #0f2a73;
+    --hrdina-3: #1f55c9;
+    --stin: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .3);
+    --stin-hover: 0 2px 4px rgba(0, 0, 0, .5), 0 14px 32px rgba(0, 0, 0, .4);
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--pismo);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--pozadi);
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--akcent); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--akcent-tmavy); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--akcent); outline-offset: 2px; border-radius: 4px; }
+
+.obal { width: 100%; max-width: var(--sirka); margin: 0 auto; padding: 0 1.25rem; }
+
+.preskocit {
+  position: absolute; left: -999px; top: 0; z-index: 100;
+  background: var(--akcent); color: #fff; padding: .6rem 1rem; border-radius: 0 0 8px 0;
+}
+.preskocit:focus { left: 0; }
+
+/* ---------- Záhlaví a nabídka ---------- */
+.zahlavi {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--plocha) 86%, transparent);
+  -webkit-backdrop-filter: saturate(160%) blur(12px);
+  backdrop-filter: saturate(160%) blur(12px);
+  border-bottom: 1px solid var(--cara);
+}
+.zahlavi-obsah { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+.logo { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--text); font-weight: 650; letter-spacing: -.01em; }
+.logo:hover { color: var(--text); }
+.logo-znak {
+  display: inline-grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 10px;
+  background: linear-gradient(135deg, var(--hrdina-2), var(--hrdina-3)); color: #fff;
+  font-size: .9rem; font-weight: 750; letter-spacing: .02em;
+}
+.menu { display: flex; align-items: center; gap: .25rem; }
+.menu a {
+  color: var(--tlumeny); text-decoration: none; font-size: .98rem; font-weight: 550;
+  padding: .45rem .8rem; border-radius: 999px; transition: background .15s, color .15s;
+}
+.menu a:hover { background: var(--akcent-svetly); color: var(--akcent); }
+.menu a.aktivni { background: var(--akcent-svetly); color: var(--akcent); }
+.menu-prepinac { position: absolute; opacity: 0; pointer-events: none; }
+.menu-tlacitko {
+  display: none; cursor: pointer; font-weight: 600; font-size: .95rem;
+  padding: .45rem .9rem; border: 1px solid var(--cara); border-radius: 999px; background: var(--plocha);
+}
+
+/* ---------- Úvodní pruh ---------- */
+.hrdina {
+  position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(125deg, var(--hrdina-1) 0%, var(--hrdina-2) 58%, var(--hrdina-3) 100%);
+}
+.hrdina::before, .banner::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: url("../obrazky/hero-vzor.svg") right center / cover no-repeat;
+}
+.hrdina-obsah { position: relative; padding-top: 5.5rem; padding-bottom: 5.5rem; max-width: var(--sirka); }
+.hrdina-nadtitul { margin: 0 0 .9rem; font-size: .95rem; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: #bcd3ff; }
+.hrdina h1 { margin: 0; font-size: clamp(2.2rem, 5.6vw, 3.7rem); line-height: 1.08; letter-spacing: -.025em; font-weight: 780; max-width: 15ch; }
+.hrdina-podtitul { margin: 1.1rem 0 0; font-size: clamp(1.05rem, 2.2vw, 1.3rem); font-weight: 560; color: #e2ecff; }
+.hrdina-text { margin: 1rem 0 0; max-width: 40rem; color: #cfdcf7; font-size: 1.1rem; }
+.tlacitka { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+
+.tlacitko {
+  display: inline-block; font: inherit; font-weight: 650; font-size: 1rem; line-height: 1.2; cursor: pointer;
+  padding: .8rem 1.35rem; border-radius: 999px; text-decoration: none;
+  background: var(--akcent); color: #fff; border: 2px solid var(--akcent);
+  transition: transform .15s, box-shadow .15s, background .15s;
+}
+.tlacitko:hover { background: var(--akcent-tmavy); border-color: var(--akcent-tmavy); color: #fff; transform: translateY(-1px); box-shadow: var(--stin); }
+.tlacitko[hidden] { display: none; }
+.tlacitko-obrys { background: transparent; color: var(--akcent); }
+.tlacitko-obrys:hover { background: var(--akcent-svetly); color: var(--akcent-tmavy); }
+.hrdina .tlacitko { background: #fff; border-color: #fff; color: var(--hrdina-1); }
+.hrdina .tlacitko:hover { background: #eaf1ff; border-color: #eaf1ff; color: var(--hrdina-1); }
+.hrdina .tlacitko-obrys { background: transparent; border-color: rgba(255, 255, 255, .55); color: #fff; }
+.hrdina .tlacitko-obrys:hover { background: rgba(255, 255, 255, .14); border-color: #fff; color: #fff; }
+
+/* ---------- Karty na úvodu a v přehledu ---------- */
+.sekce { padding-top: 3.25rem; padding-bottom: 3.5rem; }
+.karty { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 1.5rem 0; }
+.karty-3 { margin-top: 0; }
+.karta {
+  position: relative; display: block; background: var(--plocha); border: 1px solid var(--cara); border-radius: var(--polomer);
+  padding: 1.6rem 1.5rem 1.7rem; text-decoration: none; color: var(--text); box-shadow: var(--stin);
+  transition: transform .18s, box-shadow .18s, border-color .18s;
+}
+.karta:hover { transform: translateY(-3px); box-shadow: var(--stin-hover); border-color: color-mix(in srgb, var(--akcent) 45%, var(--cara)); color: var(--text); }
+.karta h2, .karta h3 { margin: .9rem 0 .4rem; font-size: 1.2rem; line-height: 1.25; letter-spacing: -.01em; }
+.karta p { margin: 0; color: var(--tlumeny); font-size: .98rem; }
+.karta-ikona { display: inline-grid; place-items: center; width: 2.8rem; height: 2.8rem; border-radius: 12px; background: var(--akcent-svetly); color: var(--akcent); }
+.karta-ikona svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.karta-sipka { position: absolute; right: 1.3rem; bottom: 1.1rem; color: var(--akcent); font-size: 1.2rem; transition: transform .18s; }
+.karta:hover .karta-sipka { transform: translateX(4px); }
+.karty-odkazy .karta h3 { margin-top: 0; }
+.odkazy-radek { display: flex; flex-wrap: wrap; gap: .6rem; margin: 2.2rem 0 0; }
+.odkazy-radek a {
+  text-decoration: none; font-weight: 600; font-size: .95rem; padding: .45rem 1rem; border-radius: 999px;
+  border: 1px solid var(--cara); background: var(--plocha); color: var(--text); transition: border-color .15s, color .15s;
+}
+.odkazy-radek a:hover { border-color: var(--akcent); color: var(--akcent); }
+
+/* ---------- Pruh s nadpisem podstránky ---------- */
+.banner {
+  position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(125deg, var(--hrdina-1) 0%, var(--hrdina-2) 62%, var(--hrdina-3) 120%);
+}
+.banner::before { opacity: .75; background-position: right center; }
+.banner .obal { position: relative; padding-top: 3rem; padding-bottom: 3rem; }
+.banner h1 { margin: 0; font-size: clamp(1.8rem, 4.2vw, 2.7rem); line-height: 1.12; letter-spacing: -.02em; font-weight: 760; max-width: 24ch; }
+.banner p { margin: .7rem 0 0; color: #d3e1fb; font-size: 1.1rem; }
+.banner-zpet { display: inline-block; margin-bottom: .9rem; color: #bcd3ff; text-decoration: none; font-weight: 600; font-size: .95rem; }
+.banner-zpet:hover { color: #fff; text-decoration: underline; }
+
+/* ---------- Text stránek ---------- */
+.text { max-width: calc(var(--sirka-textu) + 2.5rem); padding-top: 2.6rem; padding-bottom: 4rem; }
+.text h2 { margin: 2.6rem 0 .8rem; font-size: 1.55rem; line-height: 1.25; letter-spacing: -.015em; }
+.text h2:first-child { margin-top: 0; }
+.text h3 { margin: 2rem 0 .6rem; font-size: 1.2rem; letter-spacing: -.01em; }
+.text p { margin: 0 0 1.05rem; }
+.text ul, .text ol { padding-left: 1.3rem; margin: 0 0 1.2rem; }
+.text li { margin: .3rem 0; }
+.text li::marker { color: var(--akcent); }
+.text hr { border: 0; border-top: 1px solid var(--cara); margin: 2.5rem 0; }
+
+/* seznam předmětů v hlavičce reflexí */
+.obsah-seznam { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 2.2rem; padding-bottom: 1.6rem; border-bottom: 1px solid var(--cara); }
+.obsah-seznam a {
+  text-decoration: none; font-size: .88rem; font-weight: 600; padding: .35rem .8rem; border-radius: 999px;
+  background: var(--akcent-svetly); color: var(--akcent);
+}
+.obsah-seznam a:hover { background: var(--akcent); color: #fff; }
+.text h2 + p { margin-top: 0; }
+
+/* ---------- O mně ---------- */
+.profil { display: flex; gap: 2rem; align-items: flex-start; margin: 0 0 1rem; }
+.profil-foto { flex: none; width: 159px; height: auto; border-radius: 16px; box-shadow: var(--stin); border: 1px solid var(--cara); }
+.profil-text { flex: 1; min-width: 0; }
+.profil-text > :last-child { margin-bottom: 0; }
+
+/* ---------- Kontaktní formulář ---------- */
+.formular { margin: 1.2rem 0 0; padding: 1.4rem 1.5rem; background: var(--plocha); border: 1px solid var(--cara); border-radius: var(--polomer); box-shadow: var(--stin); }
+.formular > p:first-child { margin-top: 0; color: var(--tlumeny); }
+.formular .tlacitka { margin-top: 1rem; }
+.formular:has(.formular-ramec) { padding: 0; overflow: hidden; background: #fff; }
+.formular-ramec { display: block; width: 100%; height: 860px; border: 0; }
+
+/* ---------- Patička ---------- */
+.paticka { margin-top: auto; border-top: 1px solid var(--cara); background: var(--plocha); color: var(--tlumeny); font-size: .93rem; }
+.paticka-obsah { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.5rem; padding-top: 1.6rem; padding-bottom: 1.6rem; }
+.paticka p { margin: 0; }
+.paticka-odkazy { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+.paticka a { color: var(--tlumeny); text-decoration: none; }
+.paticka a:hover { color: var(--akcent); text-decoration: underline; }
+
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+
+/* ---------- Mobil ---------- */
+@media (max-width: 760px) {
+  .menu-tlacitko { display: inline-block; }
+  .menu {
+    display: none; position: absolute; left: 0; right: 0; top: 100%;
+    flex-direction: column; align-items: stretch; gap: .2rem; padding: .75rem 1.25rem 1rem;
+    background: var(--plocha); border-bottom: 1px solid var(--cara); box-shadow: var(--stin);
+  }
+  .menu a { padding: .7rem .9rem; border-radius: 10px; }
+  .menu-prepinac:checked ~ .menu { display: flex; }
+  .menu-prepinac:focus-visible ~ .menu-tlacitko { outline: 3px solid var(--akcent); outline-offset: 2px; }
+  .hrdina-obsah { padding-top: 3.6rem; padding-bottom: 3.8rem; }
+  .hrdina::before { opacity: .22; }
+  .banner::before { opacity: .35; }
+  .profil { flex-direction: column; gap: 1.2rem; }
+  .logo-text { font-size: .98rem; }
+  .formular-ramec { height: 980px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+@media print {
+  .zahlavi, .paticka, .hrdina::before, .banner::before { display: none; }
+  .hrdina, .banner { background: none; color: #000; }
+  .banner h1, .banner p, .banner-zpet { color: #000; }
+}

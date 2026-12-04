@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block telo_trida %}uvod{% endblock %}
+{% block obsah %}
+<section class="hrdina">
+  <div class="obal hrdina-obsah">
+    <p class="hrdina-nadtitul">{{ section.extra.nadtitul }}</p>
+    <h1>{{ section.extra.nadpis | default(value=section.title) }}</h1>
+    <p class="hrdina-podtitul">{{ section.extra.podtitul }}</p>
+    <p class="hrdina-text">{{ section.extra.uvod }}</p>
+    <p class="tlacitka">
+      {%- for t in section.extra.tlacitka %}
+      <a class="tlacitko{% if not loop.first %} tlacitko-obrys{% endif %}" href="{{ get_url(path='@/' ~ t.stranka) }}">{{ t.text }}</a>
+      {%- endfor %}
+    </p>
+  </div>
+</section>
+
+<section class="obal sekce">
+  <div class="karty karty-3">
+    {%- for k in section.extra.karty %}
+    <a class="karta" href="{{ get_url(path='@/' ~ k.stranka) }}">
+      <span class="karta-ikona" aria-hidden="true">
+        {%- if k.ikona == "osoba" %}<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+        {%- elif k.ikona == "portfolio" %}<svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+        {%- else %}<svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg>{% endif %}
+      </span>
+      <h2>{{ k.nazev }}</h2>
+      <p>{{ k.popis }}</p>
+      <span class="karta-sipka" aria-hidden="true">→</span>
+    </a>
+    {%- endfor %}
+  </div>
+  <p class="odkazy-radek">
+    <a href="{{ config.extra.orcid }}">ORCID</a>
+    <a href="{{ config.extra.linkedin }}">LinkedIn</a>
+    <a href="{{ config.extra.medium }}">Medium</a>
+    <a href="{{ config.extra.skola }}">SŠSE Brno</a>
+  </p>
+</section>
+{% endblock %}

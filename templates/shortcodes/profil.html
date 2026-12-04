@@ -1,0 +1,5 @@
+{#- Portrét vedle textu (stránka O mně). Použití: {% profil(foto="portret.jpg", alt="…") %} text v Markdownu {% end %} -#}
+<div class="profil">
+  <img class="profil-foto" src="{{ get_url(path='obrazky/' ~ foto) }}" alt="{{ alt }}" width="159" height="177">
+  <div class="profil-text">{{ body | markdown | safe }}</div>
+</div>
