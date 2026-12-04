@@ -25,6 +25,10 @@ medium = "https://medium.com/@stanislavjfidrmuc"
 skola = "https://www.sssebrno.cz/"
 idz = "https://skoly.jmk.cz/management-skol/projekty/idz"
 
+# Projekt LogicFlow (web běží zatím jen na http, po vystavení certifikátu změnit na https)
+logicflow_web = "http://www.logicflow-sim.cz/"
+logicflow_github = "https://github.com/SJFidrmuc/LogicFlow"
+
 # Kontaktní formulář (Google Forms). Vložený se načte až po kliknutí, viz templates/shortcodes/formular.html.
 formular = "https://docs.google.com/forms/d/e/1FAIpQLSd3YKAgzRAa7g8imNLFS0FXdwidjWAIrFoI6AgzIqsvGz1mYQ/viewform"
 

@@ -1,7 +1,16 @@
 +++
 title = "Profesní portfolio"
-description = "Moje diplomová a bakalářská práce, seminární práce, projekty z KISKu a články na Medium."
+description = "Můj projekt LogicFlow, diplomová a bakalářská práce, seminární práce, projekty z KISKu a články na Medium."
 +++
+
+## Projekty
+
+### LogicFlow – simulátor logických obvodů
+
+Český simulátor logických obvodů pro výuku číslicové techniky. Obvod se nakreslí z hradel, klopných obvodů a čítačů, spustí se simulace a je vidět, jak signál prochází schématem. Program je zdarma, běží bez instalace na Windows, macOS, Linuxu i Raspberry Pi a jeho zdrojový kód je veřejný pod licencí MIT. Aktuální je verze 0.3.1, verze pro výuku 1.0 vyjde v září 2027.
+
+- [Web projektu LogicFlow](http://www.logicflow-sim.cz/)
+- [Zdrojový kód na GitHubu](https://github.com/SJFidrmuc/LogicFlow)
 
 ## Moje absolventská práce magisterského studia
 

@@ -30,6 +30,19 @@
     </a>
     {%- endfor %}
   </div>
+  {%- set pr = section.extra.projekt %}
+  <div class="projekt">
+    <div class="projekt-text">
+      <p class="projekt-nadtitul">{{ pr.nadtitul }}</p>
+      <h2>{{ pr.nazev }}</h2>
+      <p>{{ pr.popis }}</p>
+      <p class="projekt-stav">{{ pr.stav }}</p>
+      <p class="tlacitka">
+        <a class="tlacitko" href="{{ config.extra.logicflow_web }}">Web projektu</a>
+        <a class="tlacitko tlacitko-obrys" href="{{ config.extra.logicflow_github }}">Zdrojový kód na GitHubu</a>
+      </p>
+    </div>
+  </div>
   <p class="odkazy-radek">
     <a href="{{ config.extra.orcid }}">ORCID</a>
     <a href="{{ config.extra.linkedin }}">LinkedIn</a>

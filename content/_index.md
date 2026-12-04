@@ -36,4 +36,10 @@ nazev = "Studium na KISKu"
 popis = "Moje studijní historie a reflexe předmětů z magisterského studia."
 stranka = "studium/_index.md"
 ikona = "studium"
+
+[extra.projekt]
+nadtitul = "Můj projekt"
+nazev = "LogicFlow"
+popis = "Český simulátor logických obvodů pro výuku číslicové techniky. Nakreslíte obvod z hradel, klopných obvodů a čítačů, spustíte simulaci a sledujete, jak signál prochází schématem. Zdarma, s otevřeným zdrojovým kódem, bez instalace na Windows, macOS, Linuxu i Raspberry Pi."
+stav = "Aktuální verze 0.3.1 · verze pro výuku 1.0 vyjde v září 2027"
 +++
