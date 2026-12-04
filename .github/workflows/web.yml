@@ -30,11 +30,17 @@ jobs:
         with:
           tool: zola@${{ env.ZOLA_VERSION }}
 
+      # Adresa webu podle nastavení Pages: dočasná (sjfidrmuc.github.io/sjfidrmuc.cz) nebo vlastní doména.
+      - id: pages
+        uses: actions/configure-pages@v5
+
       - name: Sestavení webu
+        env:
+          ADRESA: ${{ steps.pages.outputs.base_url }}
         run: |
-          zola build
-          # Odkazy od kořene webu (/css/…), aby web fungoval přes http i https.
-          python3 nastroje/odkazy.py public "$(grep -m1 '^base_url' config.toml | cut -d'"' -f2)"
+          zola build --base-url "$ADRESA"
+          # Odkazy od kořene webu (/css/…), aby web fungoval přes http i https; cesta v podsložce zůstane.
+          python3 nastroje/odkazy.py public "$(echo "$ADRESA" | sed -E 's#^(https?://[^/]+).*#\1#')"
 
       - name: Kontrola odkazů uvnitř webu
         run: zola check --skip-external-links

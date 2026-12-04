@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Převede odkazy na vlastní web v sestaveném HTML na odkazy od kořene webu.
 
-Použití: python3 nastroje/odkazy.py public https://www.sjfidrmuc.cz
+Použití: python3 nastroje/odkazy.py public https://www.sjfidrmuc.cz   (druhý argument je jen adresa serveru bez cesty)
 
-Zola píše všechny odkazy celou adresou (https://www.sjfidrmuc.cz/css/…). Dokud GitHub
+Zola píše všechny odkazy celou adresou (https://www.sjfidrmuc.cz/css/…). Když web běží v podsložce
+(dočasná adresa https://sjfidrmuc.github.io/sjfidrmuc.cz/), zůstane v odkazu cesta: /sjfidrmuc.cz/css/… Dokud GitHub
 nevystaví certifikát, běží web jen přes http a prohlížeč by styl, obrázky ani odkazy přes
 https nenačetl. Odkazy od kořene (/css/…) fungují s http i https a na jakékoli doméně.
 Celé adresy zůstávají tam, kde jsou potřeba: <link rel="alternate" hreflang>, meta og:* a sitemap.
