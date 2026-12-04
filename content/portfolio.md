@@ -36,9 +36,9 @@ Bakalářská práce je také dostupná na webu Mendelovy univerzity nebo v syst
 
 - {{ dokument(cesta="kisk/sikana-do-skoly-nepatri.pdf", text="Komiks „Šikana do školy nepatří“", velikost="PDF · 2,8 MB") }} z předmětu ISKM58 Online vzdělávání: od designu k praxi
 - {{ dokument(cesta="kisk/exkurze-do-knihoven.pdf", text="Seminární práce „Exkurze do knihoven“", velikost="PDF · 0,2 MB") }}
-- [Seminární práce na téma IoT](https://drive.google.com/file/d/18I0O5CCXgHRXkeDKJ75z-kTZc4Xh_GOH/view?usp=drive_link) do předmětu ISKB30 Informace, komunikace a identita
-- [Projekt OAIS archivu pro 3D skeny soch](https://drive.google.com/file/d/1eWZrjVsY1FkfL9IrljRXZ3GV-VGs9Izk/view?usp=drive_link) do předmětu ISKB49 Digitální kurátorství
-- [Práce](https://drive.google.com/file/d/1IYhoFXKmfQX5od8-TxZnWPGc8G5gZooq/view?usp=drive_link) do předmětu ISKB48 Digitalizace kulturního dědictví
+- {{ dokument(cesta="kisk/iot.pdf", text="Seminární práce na téma IoT", velikost="PDF · 0,3 MB") }} do předmětu ISKB30 Informace, komunikace a identita
+- {{ dokument(cesta="kisk/oais-archiv-soch.pdf", text="Projekt OAIS archivu pro 3D skeny soch", velikost="PDF · 0,3 MB") }} do předmětu ISKB49 Digitální kurátorství
+- {{ dokument(cesta="kisk/dlouhodobe-digitalni-uchovavani.pdf", text="Dlouhodobé digitální uchovávání v kontextu informační vědy a digital humanities", velikost="PDF · 0,3 MB") }} do předmětu ISKB48 Digitalizace kulturního dědictví
 
 ### Články na [Medium Edtech KISK](https://medium.com/edtech-kisk)
 
