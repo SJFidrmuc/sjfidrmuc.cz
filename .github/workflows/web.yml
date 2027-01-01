@@ -7,6 +7,9 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  # Každý den nové sestavení, aby se na webu objevilo číslo nového vydání LogicFlow.
+  schedule:
+    - cron: "17 4 * * *"
 
 permissions:
   contents: read
@@ -33,6 +36,21 @@ jobs:
       # Adresa webu podle nastavení Pages: dočasná (sjfidrmuc.github.io/sjfidrmuc.cz) nebo vlastní doména.
       - id: pages
         uses: actions/configure-pages@v5
+
+      # Číslo posledního vydání LogicFlow z GitHubu. Když se nepodaří zjistit, zůstane to z config.toml.
+      - name: Verze LogicFlow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh api repos/SJFidrmuc/LogicFlow/releases/latest --jq .tag_name) || tag=""
+          verze="${tag#v}"
+          if [[ "$verze" =~ ^[0-9]+(\.[0-9]+)+$ ]]; then
+            sed -i -E "s/^(logicflow_verze = ).*/\1\"$verze\"/" config.toml
+            echo "Verze LogicFlow: $verze"
+          else
+            echo "::warning::Verzi LogicFlow se nepodařilo zjistit (odpověď: '$tag'), zůstává hodnota z config.toml."
+          fi
+          grep '^logicflow_verze' config.toml
 
       - name: Sestavení webu
         env:
