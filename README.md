@@ -28,6 +28,12 @@ nastroje/odkazy.py       převede odkazy v sestaveném HTML na odkazy od kořene
 
 Odkaz na jinou stránku webu se píše `[Portfolio](@/portfolio.md)`, na konkrétní předmět `[ISKB82](@/studium/reflexe-jaro-2026.md#iskb82)`. Zola při sestavení ověří, že stránka i kotva existují. Každý předmět v reflexi má v nadpisu pevné ID (`## ISKB82 … {#iskb82}`).
 
+## Verze LogicFlow
+
+Číslo verze se nepíše ručně. Workflow `web.yml` ho při každém sestavení (i jednou denně podle plánu) načte z posledního vydání v repozitáři LogicFlow. V Markdownu se vkládá zápisem `{{ verze_logicflow() }}`, v hlavičce úvodní stránky slovem `VERZE_PROGRAMU`. Záložní hodnota je `logicflow_verze` v `config.toml`.
+
+GitHub po 60 dnech bez změny v repozitáři denní plán vypne. Zapne se znovu v záložce Actions → Web.
+
 ## Staré adresy z Google Sites
 
 Aby nezanikly odkazy z ORCID, LinkedInu a Mediumu, mají stránky v hlavičce `aliases`, které vytvoří přesměrování:
